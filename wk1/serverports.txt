@@ -1,0 +1,39 @@
+Create text file named serverports.txt
+
+State and answer the following questions in the text file
+
+• What is the definition of server port?
+
+A server port in a number communication example; 80 it refers to an endpoint for a computer where an application on the server will listen for any incoming network connections. 
+
+• What is server port range?
+
+A server port range is a 16-bit number that can have values from 0 to 65535. It is used to identify specific applications or services on a server and is divided into three categories.
+
+1. Well-known ports range from 0 to 1023. When we use a web browser to access a website, such as https://www.nespresso.com/, the browser uses HTTPS, which operates on port 443. Port 443 is a well-known server port used by the web server to provide secure access to the web application.
+
+2. Registered ports range from 1024 to 49151 and are commonly used by specific applications. For example, when creating a React project in VS Code and running it locally at http://localhost:3000, the web server listens on port 3000, which is a registered port.
+
+3. Dynamic (private) ports are used in the range of 49152–65535. These are temporary port numbers that are automatically assigned to client devices, not servers. Clients use these ports to connect to services running on registered server ports.
+
+For example, when a client visits a website such as Nespresso, the client may use a temporary port number like 52341 (this is known as a private or dynamic port), while the web server hosting the website listens on port 443, which is the standard port for HTTPS.
+
+• How many bits does number above represent?
+
+The port number range 0–65535 this is the represents of a 16-bit value
+
+• State 10 common server ports
+
+20 - File Transfer Protocol (FTP) Data Transfer
+21 - File Transfer Protocol (FTP) Command Control
+22 - Secure Shell (SSH)
+23 - Telnet - Remote login service, unencrypted text messages
+25 - Simple Mail Transfer Protocol (SMTP) E-mail Routing
+53 - Domain Name System (DNS) service
+80 - Hypertext Transfer Protocol (HTTP) used in World Wide Web
+143 - Internet Message Access Protocol (IMAP) Management of Digital Mail
+443 - HTTP Secure (HTTPS) HTTP over TLS/SSL
+3000 - Local host 
+
+
+git commit -m "wk1 folder"
